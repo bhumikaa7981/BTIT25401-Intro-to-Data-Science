@@ -7,125 +7,149 @@
 <meta name="description" content="Course page for Introduction to Data Science, B.Tech Semester IV open elective, SCET Surat. Units, class notes and books.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bevan&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--rice:#FAF7EF;--cream:#E6F3EA;--turmeric:#FFD84D;--tomato:#C2361F;--leaf:#2E7D55;--steel:#CBD9CF;--chai:#1F3B2D;--soft:#5B6F63;--blue:#2F7FBF;--head:'Bevan',Georgia,serif;--body:'Mulish',system-ui,sans-serif}
+:root{--rice:#F4F7FA;--cream:#E8F0F7;--turmeric:#F2A93B;--tomato:#1F6FB2;--leaf:#1E8E85;--steel:#D3DEE8;--chai:#25384A;--soft:#5A6E80;--head:'Newsreader',Georgia,serif;--body:'Public Sans',system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--rice);color:var(--chai);font:18px/1.7 var(--body)}
-h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.18;margin:0 0 .5rem}
-h2{font-size:clamp(1.7rem,4vw,2.3rem)}h3{font-size:1.25rem}
-p{margin:0 0 1rem;max-width:64ch}a{color:var(--blue)}
-:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+body{margin:0;background:var(--rice);color:var(--chai);font:17.5px/1.7 var(--body)}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.18;margin:0 0 .5rem}
+h2{font-size:clamp(1.8rem,4vw,2.4rem)}h3{font-size:1.3rem}
+p{margin:0 0 1rem;max-width:64ch}a{color:var(--tomato)}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:3px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 section{padding:56px 0}
-nav{position:sticky;top:0;z-index:6;background:var(--rice);border-bottom:2px solid var(--chai)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:10px;padding-bottom:10px;align-items:center}
-nav b{font:1.1rem var(--head);margin-right:auto}
-nav a{color:var(--chai);text-decoration:none;font-size:16px;font-weight:600}nav a:hover{color:var(--tomato);text-decoration:underline}
-.btn{display:inline-block;font:700 17px var(--body);background:var(--tomato);color:#fff;border:2px solid var(--tomato);border-radius:6px;padding:9px 22px;cursor:pointer;text-decoration:none}
-.btn:hover{background:var(--chai);border-color:var(--chai)}.btn.alt{background:transparent;color:var(--chai);border-color:var(--chai)}.btn.alt:hover{background:var(--turmeric)}
-.btn.sm{font-size:15px;padding:3px 14px}
-.awning{height:44px;background:repeating-linear-gradient(90deg,var(--tomato) 0 48px,#fff 48px 96px);position:relative;margin-bottom:24px;filter:drop-shadow(0 3px 2px rgba(31,59,45,.18))}
-.awning:after{content:"";position:absolute;left:0;right:0;top:100%;height:24px;background:radial-gradient(circle at 24px 0,var(--tomato) 24px,transparent 25px) 0 0/96px 24px repeat-x,radial-gradient(circle at 72px 0,#fff 24px,transparent 25px) 0 0/96px 24px repeat-x}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:34px 0 40px}
-.sign{background:var(--turmeric);border:4px solid var(--chai);border-radius:10px;padding:16px 22px;position:relative;margin-bottom:14px}
-.sign:before,.sign:after{content:"";position:absolute;top:-30px;width:4px;height:28px;background:var(--chai)}.sign:before{left:26px}.sign:after{right:26px}
-.sign h1{font:clamp(1.9rem,5vw,3.1rem)/1.12 var(--head);margin:0}
-.sub{font-size:1.2rem;margin:10px 0}
+nav{position:sticky;top:0;z-index:6;background:#fff;border-bottom:1px solid var(--steel)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:12px;padding-bottom:12px;align-items:center}
+nav b{font:600 1.2rem var(--head);margin-right:auto}
+nav a{color:var(--chai);text-decoration:none;font-size:15px;font-weight:600}nav a:hover{color:var(--tomato);text-decoration:underline}
+.btn{display:inline-block;font:600 16px var(--body);background:var(--tomato);color:#fff;border:2px solid var(--tomato);border-radius:6px;padding:9px 22px;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--chai);border-color:var(--chai)}.btn.alt{background:transparent;color:var(--tomato)}.btn.alt:hover{background:var(--cream);color:var(--chai)}
+.btn.sm{font-size:14px;padding:3px 14px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:56px 0}
+.hero h1{font:600 clamp(2.2rem,5.5vw,3.5rem)/1.1 var(--head);border-left:6px solid var(--turmeric);padding-left:18px;margin-bottom:14px}
+.sub{font-size:1.2rem;margin:0 0 12px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:12px 0 22px}
-.tags li{background:var(--cream);border:2px solid var(--leaf);border-radius:4px;padding:0 12px;font-size:15px;font-weight:600}
+.tags li{background:var(--cream);border-radius:4px;padding:0 12px;font-size:14px;font-weight:600;color:var(--tomato)}
 .row{display:flex;gap:12px;flex-wrap:wrap}
-.bill{background:#fff;border:1px solid var(--steel);border-radius:4px 4px 0 0;box-shadow:0 10px 22px rgba(31,59,45,.14);padding:22px 24px 30px;max-width:420px;margin:0 auto;width:100%;transform:rotate(1.2deg);position:relative}
-.bill:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:linear-gradient(-45deg,transparent 8px,#fff 0) 0 0/16px 12px,linear-gradient(45deg,transparent 8px,#fff 0) 0 0/16px 12px}
-.bill h3{text-align:center;border-bottom:2px dashed var(--steel);padding-bottom:6px}
-.bm{font-size:14px;color:var(--soft);text-align:center;margin:4px auto}
-.line{display:flex;justify-content:space-between;gap:12px;width:100%;background:none;border:0;border-bottom:1px dashed var(--steel);padding:7px 2px;font:inherit;font-size:16px;color:var(--chai);cursor:pointer;text-align:left}
-.line small{display:block;font-size:13px;color:var(--soft);padding-left:1.1em;line-height:1.3}.line b{white-space:nowrap}.line:hover{background:var(--cream)}
-.tot{display:flex;justify-content:space-between;font-size:1.1rem;padding:8px 2px;border-top:2px solid var(--chai);margin-top:6px}
-.band{background:var(--cream);border-block:2px solid var(--chai)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+.k{background:#fff;border:1px solid var(--steel);border-top:4px solid var(--leaf);border-radius:6px;padding:8px 12px;font-size:13px;color:var(--soft);line-height:1.3}
+.k b{display:block;font:600 1.7rem var(--head);color:var(--chai)}
+.agenda{background:#fff;border:1px solid var(--steel);border-radius:8px;box-shadow:0 10px 26px rgba(37,56,74,.1);padding:22px 24px}
+.agenda h3{margin:0}.bm{font-size:14px;color:var(--soft);margin:0 0 8px}
+.line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;width:100%;background:none;border:0;border-top:1px solid var(--steel);padding:9px 4px;font:inherit;font-size:15.5px;color:var(--chai);cursor:pointer;text-align:left}
+.line:hover{background:var(--cream)}.line b{white-space:nowrap;color:var(--soft);font-weight:600}
+.wb{flex-basis:100%;height:6px;background:var(--steel);border-radius:3px}.wb u{display:block;height:100%;background:var(--leaf);border-radius:3px;text-decoration:none}
+.tot{display:flex;justify-content:space-between;font-weight:700;padding:10px 4px 0;border-top:2px solid var(--chai)}
+.band{background:var(--cream);border-block:1px solid var(--steel)}
 .glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:20px}
-.card{background:#fff;border-radius:6px;border:2px solid var(--chai);padding:22px}
-.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0 0;font-size:16px}.facts dt{font-weight:800}.facts dd{margin:0}
-.bar{display:flex;height:28px;border-radius:4px;overflow:hidden;margin:8px 0;font-size:13px;border:2px solid var(--chai)}
+.card{background:#fff;border-radius:8px;border:1px solid var(--steel);box-shadow:0 4px 14px rgba(37,56,74,.07);padding:22px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0 0;font-size:15.5px}.facts dt{font-weight:700}.facts dd{margin:0}
+.bar{display:flex;height:28px;border-radius:4px;overflow:hidden;margin:8px 0;font-size:13px}
 .bar span{display:grid;place-items:center}
-.co{display:grid;grid-template-columns:44px 1fr;gap:2px 10px;font-size:16px;margin:10px 0}.co em{font-style:normal;font-weight:800;color:var(--tomato)}
-.co div{grid-column:2;height:8px;background:var(--steel);border-radius:4px}.co i{display:block;height:100%;background:var(--leaf);border-radius:4px}
-.kats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:22px}
-.kat{font:inherit;color:var(--chai);text-align:left;background:var(--turmeric);border:3px solid var(--chai);border-radius:6px 26px 26px 6px;padding:14px 16px 14px 52px;cursor:pointer;position:relative;transition:transform .2s}
-.kat:before{content:"";position:absolute;left:16px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--rice);border:3px solid var(--chai)}
-.kat:nth-child(odd){transform:rotate(-1deg)}.kat:nth-child(even){transform:rotate(1deg)}.kat:hover{transform:translateY(-4px) rotate(0)}
-.kat[aria-pressed=true]{background:var(--leaf);color:#fff}.kat[aria-pressed=true] .n,.kat[aria-pressed=true] span{color:#fff}
-.kat .n{font:1.9rem/1 var(--head);display:block;color:var(--tomato)}.kat b{display:block;font-size:17px;line-height:1.25;margin:2px 0}.kat span{font-size:14px;color:var(--soft)}
-#panel{margin-top:26px;background:#fff;border:3px solid var(--chai);border-radius:6px;padding:24px}
-#panel .q{font-size:1.15rem;color:var(--tomato);font-weight:800}
+.co{display:grid;grid-template-columns:44px 1fr;gap:2px 10px;font-size:15.5px;margin:10px 0}.co em{font-style:normal;font-weight:700;color:var(--tomato)}
+.co div{grid-column:2;height:7px;background:var(--steel);border-radius:4px}.co i{display:block;height:100%;background:var(--leaf);border-radius:4px}
+.kats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}
+.kat{font:inherit;color:var(--chai);text-align:left;background:#fff;border:1px solid var(--steel);border-left:6px solid var(--leaf);border-radius:8px;padding:14px 16px;cursor:pointer;transition:box-shadow .2s,transform .2s}
+.kat:hover{box-shadow:0 8px 20px rgba(37,56,74,.15);transform:translateY(-2px)}
+.kat[aria-pressed=true]{background:var(--tomato);border-color:var(--tomato);color:#fff}.kat[aria-pressed=true] span{color:#E8F0F7}.kat[aria-pressed=true] .n{background:#fff}
+.kat .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--cream);color:var(--tomato);font:600 1.2rem var(--head);margin-bottom:6px}
+.kat b{display:block;font-size:17px;line-height:1.3;margin:0 0 2px}.kat span:not(.n){font-size:14px;color:var(--soft)}
+#panel{margin-top:26px;background:#fff;border:1px solid var(--steel);border-top:5px solid var(--tomato);border-radius:8px;padding:24px;box-shadow:0 4px 14px rgba(37,56,74,.07)}
+#panel .q{font-size:1.1rem;color:var(--tomato);font-weight:600}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
 #panel ul{margin:6px 0 0;padding-left:20px}
-.note{background:var(--rice);border:2px dashed var(--steel);border-radius:6px;padding:10px 14px;font-size:16px}
+.note{background:var(--rice);border:1px dashed var(--soft);border-radius:6px;padding:10px 14px;font-size:15.5px}
 .play{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:24px}
-label{display:block;font-size:16px;margin-top:10px}input[type=range]{width:100%;accent-color:var(--tomato)}
-.days{display:flex;align-items:flex-end;gap:5px;height:110px;margin:12px 0;border-bottom:3px solid var(--chai)}
-.days i{flex:1;background:var(--leaf);border-radius:3px 3px 0 0;min-width:0;transition:height .15s}.days i.f{background:var(--turmeric);border:2px solid var(--chai)}
-.big{display:flex;gap:18px;font-size:16px}.big b{font:1.5rem var(--head);display:block;color:var(--tomato)}
-.msg{font-size:16px;min-height:3em;margin:8px 0 0;max-width:none}
+label{display:block;font-size:15.5px;margin-top:10px}input[type=range]{width:100%;accent-color:var(--tomato)}
+.days{display:flex;align-items:flex-end;gap:5px;height:110px;margin:12px 0;border-bottom:2px solid var(--chai)}
+.days i{flex:1;background:var(--leaf);border-radius:3px 3px 0 0;min-width:0;transition:height .15s}.days i.f{background:var(--turmeric)}
+.big{display:flex;gap:18px;font-size:15px}.big b{font:600 1.6rem var(--head);display:block;color:var(--tomato)}
+.msg{font-size:15.5px;min-height:3em;margin:8px 0 0;max-width:none}
 svg.plot{width:100%;height:auto;background:var(--rice);border-radius:6px}
 .books ul,.res ul{padding-left:20px;margin:6px 0 0}li{margin-bottom:6px}
-.teacher{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center}
-.photo{background:var(--turmeric);border:4px solid var(--chai);border-radius:8px;padding:12px 12px 54px;position:relative;aspect-ratio:4/5}
-.photo:after{content:"Your shopkeeper for the semester";position:absolute;left:12px;right:12px;bottom:10px;text-align:center;font-size:15px;font-weight:800}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1;border:2px solid var(--chai)}
-.photo span{position:absolute;inset:12px 12px 54px;display:grid;place-items:center;background:var(--cream);font:4rem var(--head);color:var(--leaf);border:2px solid var(--chai)}
-blockquote{margin:14px 0;padding-left:16px;border-left:6px solid var(--tomato);font:1.2rem/1.45 var(--head)}
-.stats{display:flex;gap:10px;flex-wrap:wrap;padding:0;list-style:none;margin:14px 0}.stats li{background:var(--cream);border:2px solid var(--leaf);border-radius:4px;padding:0 12px;font-size:16px;font-weight:600}
-.contact{background:var(--leaf);color:#fff}.contact h2{color:var(--turmeric)}.contact .btn.alt{color:#fff;border-color:#fff}.contact .btn.alt:hover{background:#fff;color:var(--chai)}
-footer{padding:18px;text-align:center;font-size:15px;color:var(--soft)}
-@media(max-width:760px){.hero,.teacher{grid-template-columns:1fr}.photo{max-width:230px;margin:0 auto}.bill{transform:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.teacher{display:grid;grid-template-columns:250px 1fr;gap:40px;align-items:start}
+.photo{background:#fff;border:1px solid var(--steel);border-radius:6px;padding:10px;box-shadow:0 10px 26px rgba(37,56,74,.12);position:relative;aspect-ratio:4/5}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1;border-radius:3px}
+.photo span{position:absolute;inset:10px;display:grid;place-items:center;background:var(--cream);font:600 4rem var(--head);color:var(--tomato)}
+.teacher h3{font-size:2rem;margin:0}.role{color:var(--tomato);font-weight:600;margin:2px 0 0}.inst{color:var(--soft);margin:0 0 14px;font-size:16px}
+blockquote{margin:14px 0;padding-left:16px;border-left:4px solid var(--turmeric);font:italic 500 1.2rem/1.5 var(--head)}
+.stats{display:flex;gap:12px;flex-wrap:wrap;padding:0;list-style:none;margin:16px 0}.stats li{border-top:3px solid var(--leaf);padding:4px 16px 0 0;font-size:15px;color:var(--soft)}.stats b{display:block;font:600 1.6rem var(--head);color:var(--chai)}
+.contact{background:var(--tomato);color:#fff}.contact h2{color:#fff}.contact .btn.alt{color:#fff;border-color:#fff}.contact .btn.alt:hover{background:#fff;color:var(--chai)}
+footer{padding:18px;text-align:center;font-size:14px;color:var(--soft)}
+
+h2:after{content:"";display:block;width:64px;height:5px;background:var(--turmeric);border-radius:3px;margin-top:8px}
+.band{background-image:radial-gradient(var(--steel) 1.6px,transparent 1.7px);background-size:22px 22px}
+.hero{position:relative}
+.deco{position:absolute;pointer-events:none;animation:bob 6s ease-in-out infinite}
+.d1{width:64px;left:47%;top:18px}.d2{width:58px;left:-8px;bottom:6px;animation-delay:-3s}
+@keyframes bob{50%{translate:0 -10px}}
+.agenda{position:relative}
+.sticker{position:absolute;top:-26px;right:-12px;width:92px;height:92px;border-radius:50%;background:var(--turmeric);border:3px solid #fff;box-shadow:0 6px 14px rgba(37,56,74,.22);display:grid;place-items:center;text-align:center;font:700 13px/1.2 var(--body);transform:rotate(9deg);z-index:2}
+.wb u{animation:grow 1.2s ease-out}@keyframes grow{from{width:0}}
+.k{transition:transform .2s}.k:nth-child(odd){transform:rotate(-1.5deg)}.k:nth-child(even){transform:rotate(1.5deg)}.k:hover{transform:translateY(-4px) rotate(0)}
+.tk{overflow:hidden;padding:20px 0}
+.ticker{background:var(--turmeric);border-block:2px solid var(--chai);transform:rotate(-1deg);margin:0 -10px}
+.trk{display:flex;width:max-content;animation:slide 34s linear infinite}
+.trk span{padding:7px 20px;font:600 1.15rem var(--head);white-space:nowrap}
+.trk span:after{content:"";display:inline-block;width:8px;height:8px;background:var(--chai);margin-left:40px;transform:rotate(45deg)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.kat{position:relative;padding-right:60px}
+.ic{position:absolute;right:14px;top:14px;width:36px;height:36px;fill:none;stroke:var(--soft);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.kat[aria-pressed=true] .ic{stroke:#fff}
+.kat:nth-child(6n+1){border-left-color:#1E8E85}.kat:nth-child(6n+2){border-left-color:#1F6FB2}.kat:nth-child(6n+3){border-left-color:#F2A93B}.kat:nth-child(6n+4){border-left-color:#E0674A}.kat:nth-child(6n+5){border-left-color:#5FA84A}.kat:nth-child(6n+6){border-left-color:#3FA7D6}
+#panel>*{animation:pop .35s ease-out}@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:760px){.deco{display:none}.sticker{right:6px;width:80px;height:80px}}
+.logo{width:26px;height:26px;vertical-align:-6px;margin-right:8px}.cb{display:inline-block;background:var(--turmeric);color:var(--chai);font:700 12px var(--body);border-radius:4px;padding:1px 9px;margin-right:10px;vertical-align:2px}
+@media(max-width:760px){.hero,.teacher{grid-template-columns:1fr}.photo{max-width:220px}.kpis{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Intro to Data Science</b><a href="#course">Course</a><a href="#units">Units</a><a href="#play">Play</a><a href="#books">Books</a><a href="#teacher">Instructor</a></div></nav>
+<nav><div class="wrap"><b><svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="15" width="6" height="11" rx="1.5" fill="#1E8E85"/><rect x="11" y="9" width="6" height="17" rx="1.5" fill="#F2A93B"/><rect x="20" y="3" width="6" height="23" rx="1.5" fill="#1F6FB2"/></svg>Insight Desk</b><a href="#course">Course</a><a href="#units">Units</a><a href="#play">Play</a><a href="#books">Books</a><a href="#teacher">Instructor</a></div></nav>
 <main>
-<div class="awning" aria-hidden="true"></div>
-<div class="wrap"><header class="hero">
+<div class="wrap"><header class="hero"><svg class="deco d1" viewBox="0 0 64 56" aria-hidden="true"><rect x="2" y="30" width="14" height="24" rx="3" fill="#1E8E85"/><rect x="25" y="14" width="14" height="40" rx="3" fill="#F2A93B"/><rect x="48" y="2" width="14" height="52" rx="3" fill="#1F6FB2"/></svg><svg class="deco d2" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" fill="#F7D08F"/><path d="M30 30V4a26 26 0 0 1 24 16z" fill="#E0674A"/><path d="M30 30L54 20a26 26 0 0 1-8 32z" fill="#1E8E85"/></svg>
 <div>
-<div class="sign"><h1>Introduction to Data Science</h1></div>
-<p class="sub">Every shop has a story hiding in its sales book. Data science is how you read it.</p>
+<h1>Introduction to Data Science</h1>
+<p class="sub">Welcome to the team. Clients bring messy numbers and big questions. You bring back decisions.</p>
 <ul class="tags"><li>BTIT25401</li><li>B.Tech II, Semester IV</li><li>Open elective</li><li>SCET, Surat</li></ul>
-<div class="row"><a class="btn" href="#units">Walk into the shop</a><a class="btn alt" href="#play">Try the till</a></div>
+<div class="row"><a class="btn" href="#units">View the units</a><a class="btn alt" href="#play">Try the demos</a></div>
+<div class="kpis"><div class="k"><b>3</b>credits</div><div class="k"><b>45</b>teaching hours</div><div class="k"><b>6</b>units</div><div class="k"><b>50+50</b>CCE and SEE marks</div></div>
 </div>
-<div class="bill"><h3>Cash memo</h3><p class="bm">Data Science Store, SCET Surat</p><div id="bill"></div><div class="tot"><span>Total</span><b>45 hrs</b></div><p class="bm">Thank you, visit again. Tap a line to open that unit.</p></div>
+<div class="agenda"><div class="sticker">No coding<br>needed</div><h3>Client project pipeline</h3><p class="bm">Every project moves through six stages. The bars show how much each stage counts. Tap one to open it.</p><div id="bill"></div><div class="tot"><span>Total</span><span>45 hours, 100%</span></div></div>
 </header></div>
 
+<div class="tk" aria-hidden="true"><div class="ticker"><div class="trk"><span>Mean</span><span>Median</span><span>Mode</span><span>Variance</span><span>Correlation</span><span>Histogram</span><span>p-value</span><span>T-test</span><span>ANOVA</span><span>Regression</span><span>R squared</span><span>Logistic</span><span>KNN</span><span>Decision tree</span><span>ROC curve</span><span>Mean</span><span>Median</span><span>Mode</span><span>Variance</span><span>Correlation</span><span>Histogram</span><span>p-value</span><span>T-test</span><span>ANOVA</span><span>Regression</span><span>R squared</span><span>Logistic</span><span>KNN</span><span>Decision tree</span><span>ROC curve</span></div></div></div>
 <section class="band" id="course"><div class="wrap">
-<h2>Before we start</h2>
+<h2>Your first day at the firm</h2>
+<p>Imagine a small analytics firm. Clients walk in with messy numbers and one big question: why did sales fall, which customers will leave, how much should we stock? You are the newest junior analyst. This course follows one project from raw data to a decision.</p>
 <p>You already do data science. When you check three shops before buying a phone, you are collecting data and comparing it. This course gives that habit a proper method.</p>
 <p>You do not need to know coding or any prerequisite subject. Students from every branch are welcome.</p>
 <div class="glance">
 <div class="card"><h3>The course in numbers</h3>
 <dl class="facts"><dt>Credits</dt><dd>3 (3 lectures a week)</dd><dt>Teaching</dt><dd>45 hours</dd><dt>Marks</dt><dd>50 continuous evaluation, 50 semester end exam</dd><dt>Prerequisite</dt><dd>None</dd></dl>
 <p style="margin:14px 0 0;font-size:16px">What the exam asks of you:</p>
-<div class="bar" role="img" aria-label="Remember 20, understand 45, apply 35 percent"><span style="width:20%;background:#FFF0A8">Remember 20</span><span style="width:45%;background:var(--turmeric)">Understand 45</span><span style="width:35%;background:var(--leaf)">Apply 35</span></div></div>
+<div class="bar" role="img" aria-label="Remember 20, understand 45, apply 35 percent"><span style="width:20%;background:#F7D08F">Remember 20</span><span style="width:45%;background:var(--turmeric)">Understand 45</span><span style="width:35%;background:var(--leaf)">Apply 35</span></div></div>
 <div class="card"><h3>By the end you can</h3><div id="cos"></div></div>
 </div></div></section>
 
 <section id="units"><div class="wrap">
-<h2>The six shelves</h2>
-<p>Tap a price tag to see its topics and class notes. Notes are added after each topic is discussed in class.</p>
+<h2>The six project stages</h2>
+<p>Tap a stage to see its topics and class notes. Notes are added after each topic is discussed in class.</p>
 <div class="kats" id="kats"></div>
 <div id="panel" aria-live="polite"></div>
 </div></section>
 
 <section class="band" id="play"><div class="wrap">
 <h2>Play with the ideas</h2>
-<p>Two small toys from the units ahead. Try them before the theory.</p>
+<p>Two small client projects from the units ahead. Try them before the theory.</p>
 <div class="play">
-<div class="card"><h3>The tea shop (Unit 2)</h3>
-<p style="font-size:16px;margin:4px 0 0">A tea shop sells about 40 cups a day. One day is a festival. Slide to change the festival day sales.</p>
+<div class="card"><h3>Client data: daily sales (Unit 2)</h3>
+<p style="font-size:16px;margin:4px 0 0">A tea business sells about 40 cups a day. One day is a festival. Slide to change the festival day sales.</p>
 <label for="fest">Festival day cups: <b id="fv">43</b></label><input type="range" id="fest" min="30" max="400" value="43">
 <div class="days" id="days" aria-hidden="true"></div>
 <div class="big"><div><b id="mean">0</b>mean</div><div><b id="med">0</b>median</div></div>
 <p class="msg" id="m1" aria-live="polite"></p></div>
-<div class="card"><h3>Fit the line (Unit 5)</h3>
+<div class="card"><h3>Client forecast: fit the line (Unit 5)</h3>
 <p style="font-size:16px;margin:4px 0 0">Colder days sell more chai. Move the line to match the dots. Lower error is better.</p>
 <svg class="plot" id="plot" viewBox="0 0 300 190" role="img" aria-label="Scatter of temperature against cups sold with an adjustable line"></svg>
 <label for="sl">Slope: <b id="sv"></b></label><input type="range" id="sl" min="-6" max="2" step="0.1" value="0">
@@ -149,15 +173,14 @@ footer{padding:18px;text-align:center;font-size:15px;color:var(--soft)}
 </div></div></section>
 
 <section class="band" id="teacher"><div class="wrap">
-<h2>Meet your instructor</h2>
+<h2>Course instructor</h2>
 <div class="teacher">
 <div class="photo"><span aria-hidden="true">BS</span><img src="prof-bhumika.jpg" alt="Prof. Bhumika Shah" onerror="this.style.display='none'"></div>
-<div><h3 style="font-size:1.7rem">Prof. Bhumika Shah</h3>
-<p style="margin:2px 0;color:var(--soft)">Assistant Professor, Department of Artificial Intelligence and Data Science (IT), SCET, Surat</p>
-<blockquote>There is no silly data question, only questions we have not asked clearly yet.</blockquote>
+<div><h3>Prof. Bhumika Shah</h3><p class="role">Assistant Professor</p><p class="inst">Department of Artificial Intelligence and Data Science (IT), Sarvajanik College of Engineering and Technology, Surat</p>
+<blockquote>Good analysis begins with a clearly asked question.</blockquote>
 <p>I have been teaching computer engineering for 21 years. I like AI, NLP and image processing, and I like it most when a student says "oh, so that is what that means."</p>
-<ul class="stats"><li>21 years teaching</li><li>11+ papers</li><li>200+ citations</li></ul>
-<p style="font-size:16px">Outside class: reading, writing, theatre, and building ideas.</p></div>
+<ul class="stats"><li><b>21</b>years teaching</li><li><b>11+</b>papers published</li><li><b>200+</b>citations</li></ul>
+</div>
 </div></div></section>
 
 <section class="contact"><div class="wrap">
@@ -171,21 +194,22 @@ footer{padding:18px;text-align:center;font-size:15px;color:var(--soft)}
 <script>
 /* UNIT DATA: add class notes as ['Title','notes/unit02/file.pdf'] in the last list of a unit */
 const U=[
-[1,'Stock the shelves','Introduction to Data Science',5,10,'Before opening a shop you decide what to stock and who will buy it. That is data science thinking: start with the question.',['Definition of data science','Structured and unstructured data','Qualitative and quantitative data','Levels of data: nominal, ordinal, interval and ratio','Role of data science in engineering','Life cycle, components, tools and techniques','Applications of data science'],[]],
-[2,'Count the stock','Exploratory Data Analysis',9,20,'Five shops on a street earn 20,000 a month and a sixth earns 2 lakh. What is the "average" shop earning, and who is it describing?',['Purpose and importance of EDA, data frames','Exploring numerical and categorical data','Location: mean, weighted mean, trimmed mean, median, weighted median, mode, outliers, percentiles','Variability: deviation, variance, standard deviation, range, interquartile range','Correlation','Distributions: symmetric, skewed, normal, binomial','Handling missing values','Linear and one hot encoding, data standardisation'],[]],
-[3,'Dress the window','Data Visualization',5,10,'Why can one good chart settle an argument that a table of numbers could not?',['Importance of data visualisation','Box plot','Frequency tables and histograms','Bar chart and line chart','Scatter plot and density plot'],[]],
+[1,'Stock the shelves','Introduction to Data Science',5,10,'A client wants to launch a new product. Before a single number is crunched, what must you ask them first?',['Definition of data science','Structured and unstructured data','Qualitative and quantitative data','Levels of data: nominal, ordinal, interval and ratio','Role of data science in engineering','Life cycle, components, tools and techniques','Applications of data science'],[]],
+[2,'Count the stock','Exploratory Data Analysis',9,20,'Five small firms earn 20,000 a month and a sixth earns 2 lakh. What is the "average" earning, and who is it describing?',['Purpose and importance of EDA, data frames','Exploring numerical and categorical data','Location: mean, weighted mean, trimmed mean, median, weighted median, mode, outliers, percentiles','Variability: deviation, variance, standard deviation, range, interquartile range','Correlation','Distributions: symmetric, skewed, normal, binomial','Handling missing values','Linear and one hot encoding, data standardisation'],[]],
+[3,'Dress the window','Data Visualization',5,10,'A manager has five minutes and a sheet of 10,000 rows. Which chart makes the point in one glance?',['Importance of data visualisation','Box plot','Frequency tables and histograms','Bar chart and line chart','Scatter plot and density plot'],[]],
 [4,'Did the sale really work?','Statistical Inference',9,20,'Sales went up during the festive discount. Was it the discount, or would sales have gone up anyway?',['Data sampling: random and stratified','Hypothesis and types of hypothesis','p-value and significance levels','One tailed and two tailed tests','Z-test, T-test and ANOVA'],[]],
 [5,'How much stock for Diwali?','Regression Analysis',8,20,'If chai sales rise when it gets colder, how many extra cups should you make when the temperature drops by 5 degrees?',['Regression problems and continuous outcomes','Simple linear regression','Slope and intercept, and prediction','Multiple linear regression','Error measures: MAE, MSE, RMSE and R squared'],[]],
 [6,'Will they buy, or just browse?','Classification Techniques',9,20,'A test that always says "no fraud" is 99 percent accurate when 1 bill in 100 is fraud. So why is it useless?',['Classification, and how it differs from regression','Logistic regression and the sigmoid function','K-Nearest Neighbours','Decision trees','Accuracy, precision, recall, F1 score, ROC curve and AUC','The rare class problem','Underfitting and overfitting'],[]]
 ];
-const $=id=>document.getElementById(id),col=['#F2B632','#E8795A','#8FC27A','#FFF0A8','#F2A65A','#A9D6C0'];
+const $=id=>document.getElementById(id),col=['#F2B632','#E8795A','#8FC27A','#F7D08F','#F2A65A','#A9D6C0'];
 function show(n){const u=U[n-1];document.querySelectorAll('.kat').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u==n));
-$('panel').innerHTML=`<h3>Unit ${u[0]}: ${u[2]}</h3><p class="q">${u[5]}</p><div class="two"><div><b>Topics (${u[3]} hours, ${u[4]}% of the course)</b><ul>${u[6].map(t=>`<li>${t}</li>`).join('')}</ul></div><div><b>Class notes</b>${u[7].length?`<ul>${u[7].map(f=>`<li><a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a></li>`).join('')}</ul>`:'<p class="note" style="margin-top:8px">Notes for this unit will appear here after we discuss the topics in class.</p>'}</div></div>`}
-$('kats').innerHTML=U.map(u=>`<button class="kat" aria-pressed="false" data-u="${u[0]}"><span class="n">${u[0]}</span><b>${u[2]}</b><span>${u[3]} hrs, ${u[4]}% of the course</span></button>`).join('');
+$('panel').innerHTML=`<h3>Unit ${u[0]}: ${u[2]}</h3><p class="q"><span class="cb">Client brief</span>${u[5]}</p><div class="two"><div><b>Topics (${u[3]} hours, ${u[4]}% of the course)</b><ul>${u[6].map(t=>`<li>${t}</li>`).join('')}</ul></div><div><b>Class notes</b>${u[7].length?`<ul>${u[7].map(f=>`<li><a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a></li>`).join('')}</ul>`:'<p class="note" style="margin-top:8px">Notes for this unit will appear here after we discuss the topics in class.</p>'}</div></div>`}
+const IC=['<ellipse cx="18" cy="9" rx="11" ry="4"/><path d="M7 9v18c0 2.2 5 4 11 4s11-1.8 11-4V9M7 18c0 2.2 5 4 11 4s11-1.8 11-4"/>','<circle cx="16" cy="16" r="9"/><path d="M23 23l9 9"/>','<path d="M5 31V19M14 31V9M23 31V15M32 31V23" stroke-width="4"/>','<path d="M3 30c6 0 6-24 15-24s9 24 15 24M3 30h30"/>','<path d="M4 30L14 18l7 5 11-15M26 8h6v6"/>','<circle cx="18" cy="18" r="13"/><path d="M18 18V5M18 18l11 8"/>'];
+$('kats').innerHTML=U.map(u=>`<button class="kat" aria-pressed="false" data-u="${u[0]}"><svg class="ic" viewBox="0 0 36 36" aria-hidden="true">${IC[u[0]-1]}</svg><span class="n">${u[0]}</span><b>${u[2]}</b><span>${u[3]} hrs, ${u[4]}% of the course</span></button>`).join('');
 $('kats').addEventListener('click',e=>{const b=e.target.closest('.kat');if(b)show(+b.dataset.u)});show(1);
 const CO=[['CO1','Explain the basic ideas and parts of data science',10],['CO2','Describe data and read averages and spread',20],['CO3','Build and read basic charts',10],['CO4','Understand hypothesis testing and inference',20],['CO5','Explain regression and judge how well it works',20],['CO6','Describe classification and judge it with metrics',20]];
 $('cos').innerHTML=CO.map(c=>`<div class="co"><em>${c[0]}</em><span>${c[1]} (${c[2]}%)</span><div><i style="width:${c[2]*4}%"></i></div></div>`).join('');
-$('bill').innerHTML=U.map(u=>`<button class="line" data-u="${u[0]}"><span>${u[0]}. ${u[2]}<small>${u[1]}</small></span><b>${u[3]} hrs</b></button>`).join('');
+$('bill').innerHTML=U.map(u=>`<button class="line" data-u="${u[0]}"><span>${u[0]}. ${u[2]}</span><b>${u[3]} hrs</b><i class="wb"><u style="width:${u[4]*5}%"></u></i></button>`).join('');
 $('bill').addEventListener('click',e=>{const b=e.target.closest('.line');if(b){show(+b.dataset.u);$('units').scrollIntoView()}});
 /* chai stall */
 const base=[42,38,45,40,44,41,39];
@@ -199,10 +223,11 @@ $('fest').addEventListener('input',chai);chai();
 const X=[12,15,18,21,24,27,30],Y=[98,90,81,70,62,50,44],px=x=>20+(x-10)*13.5,py=y=>175-(y-30)*1.9;
 function fit(){const m=+$('sl').value,c=+$('ic').value;$('sv').textContent=m.toFixed(1);$('iv').textContent=c;
 const e=Math.sqrt(X.reduce((s,x,i)=>s+Math.pow(m*x+c-Y[i],2),0)/7);$('err').textContent=e.toFixed(1);
-$('plot').innerHTML=`<line x1="20" y1="175" x2="290" y2="175" stroke="#1F3B2D" stroke-width="2"/><line x1="20" y1="10" x2="20" y2="175" stroke="#1F3B2D" stroke-width="2"/><text x="150" y="188" font-size="10" text-anchor="middle" fill="#5B6F63">Temperature (C)</text><text x="6" y="14" font-size="10" fill="#5B6F63">Cups</text><line x1="${px(10)}" y1="${py(m*10+c)}" x2="${px(32)}" y2="${py(m*32+c)}" stroke="#C2361F" stroke-width="3"/>`+X.map((x,i)=>`<circle cx="${px(x)}" cy="${py(Y[i])}" r="6" fill="#2E7D55" stroke="#1F3B2D" stroke-width="2"/>`).join('')}
+$('plot').innerHTML=`<line x1="20" y1="175" x2="290" y2="175" stroke="#25384A" stroke-width="2"/><line x1="20" y1="10" x2="20" y2="175" stroke="#25384A" stroke-width="2"/><text x="150" y="188" font-size="10" text-anchor="middle" fill="#5A6E80">Temperature (C)</text><text x="6" y="14" font-size="10" fill="#5A6E80">Cups</text><line x1="${px(10)}" y1="${py(m*10+c)}" x2="${px(32)}" y2="${py(m*32+c)}" stroke="#D9552B" stroke-width="3"/>`+X.map((x,i)=>`<circle cx="${px(x)}" cy="${py(Y[i])}" r="6" fill="#1E8E85" stroke="#25384A" stroke-width="2"/>`).join('')}
 $('sl').addEventListener('input',fit);$('ic').addEventListener('input',fit);
 $('best').onclick=()=>{const n=7,sx=X.reduce((a,b)=>a+b),sy=Y.reduce((a,b)=>a+b),sxy=X.reduce((s,x,i)=>s+x*Y[i],0),sxx=X.reduce((s,x)=>s+x*x,0);
 const m=(n*sxy-sx*sy)/(n*sxx-sx*sx),c=(sy-m*sx)/n;$('sl').value=m.toFixed(1);$('ic').value=Math.round(c);fit()};fit();
+document.querySelectorAll('.k b').forEach(b=>{const t=+b.textContent;if(!t||matchMedia('(prefers-reduced-motion:reduce)').matches)return;let n=0;const id=setInterval(()=>{n=Math.min(t,n+Math.ceil(t/25));b.textContent=n;if(n>=t)clearInterval(id)},35)});
 </script>
 </body>
 </html>
