@@ -181,7 +181,7 @@ const U=[
 const $=id=>document.getElementById(id),col=['#F2B632','#E8795A','#8FC27A','#FFF0A8','#F2A65A','#A9D6C0'];
 function show(n){const u=U[n-1];document.querySelectorAll('.kat').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u==n));
 $('panel').innerHTML=`<h3>Unit ${u[0]}: ${u[2]}</h3><p class="q">${u[5]}</p><div class="two"><div><b>Topics (${u[3]} hours, ${u[4]}% of the course)</b><ul>${u[6].map(t=>`<li>${t}</li>`).join('')}</ul></div><div><b>Class notes</b>${u[7].length?`<ul>${u[7].map(f=>`<li><a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a></li>`).join('')}</ul>`:'<p class="note" style="margin-top:8px">Notes for this unit will appear here after we discuss the topics in class.</p>'}</div></div>`}
-$('kats').innerHTML=U.map(u=>`<button class="kat" aria-pressed="false" data-u="${u[0]}"><span class="n">${u[0]}</span><b>${u[1]}</b><span>${u[2]}, ${u[3]} hrs</span></button>`).join('');
+$('kats').innerHTML=U.map(u=>`<button class="kat" aria-pressed="false" data-u="${u[0]}"><span class="n">${u[0]}</span><b>${u[2]}</b><span>${u[3]} hrs, ${u[4]}% of the course</span></button>`).join('');
 $('kats').addEventListener('click',e=>{const b=e.target.closest('.kat');if(b)show(+b.dataset.u)});show(1);
 const CO=[['CO1','Explain the basic ideas and parts of data science',10],['CO2','Describe data and read averages and spread',20],['CO3','Build and read basic charts',10],['CO4','Understand hypothesis testing and inference',20],['CO5','Explain regression and judge how well it works',20],['CO6','Describe classification and judge it with metrics',20]];
 $('cos').innerHTML=CO.map(c=>`<div class="co"><em>${c[0]}</em><span>${c[1]} (${c[2]}%)</span><div><i style="width:${c[2]*4}%"></i></div></div>`).join('');
